@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Info class catch up rush</title>
+    <script src="script_partie2.js"></script>
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+    <h1>Jeu dont tu es le héros</h1>
+    <h2>Présentation rapide</h2>
+    <p>Vous êtes désormais dans la deuxième partie du jeu. Vous vous trouvez maintenant dans le centre ville d'Aurillac. Bonne aventure !</p>
+    <h2>Aventure !</h2>
+    <p id="texte">Clique sur une zone de l'image pour avancer dans l'histoire.</p>
+    <div class="ligne">
+        <video id="video" width="575" height="400" controls></video>
+        <img id="image" src="rond_point.jpg" alt="Image Map" usemap="#navigation" width="575" height="400">
+    </div>
+
+    <map name="navigation">
+        <area shape="rect" coords="18,180,156,280"   href="javascript:void(0);" onclick="fonction1()" alt="Zone 1">
+        <area shape="rect" coords="168,180,288,280"  href="javascript:void(0);" onclick="fonction2()" alt="Zone 2">
+        <area id="zone3" shape="rect" coords="300,180,420,280" href="javascript:void(0);" onclick="fonction3()" alt="Zone 3">
+        <area shape="rect" coords="444,180,582,280"  href="javascript:void(0);" onclick="fonction4()" alt="Zone 4">
+        <area shape="rect" coords="210,300,390,380"  href="javascript:void(0);" onclick="fonction5()" alt="Zone 5">
+    </map>
+
+</body>
+
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Info class catch up rush</title>
+    <script src="script_partie1.js"></script>
+    <link rel="stylesheet" href="style1.css">
+</head>
+
+<body>
+
+    <h1>Jeu dont tu es le héros</h1>
+    <h2>Introduction rapide :</h2>
+    <p>Vous êtes désormais libre dans l'enceinte du lycée à vous de naviguer !</p>
+    <h2>Aventure :</h2>
+    <p id="texte">Clique sur une zone de l'image pour avancer dans l'histoire.</p>
+    <div class="ligne">
+        <video id="video" width="600" height="400" src="" controls></video>
+        <img id="image" src="cour.jpg" alt="Image Map" usemap="#imagemap" width="600" height="400">
+    </div>
+
+    <map name="imagemap">
+        <area id="1" shape="rect" coords="120,10,250,80"   href="#" alt="BlocS"            onclick="fonction1()">
+        <area id="2" shape="rect" coords="180,130,360,200" href="#" alt="Toilettes droite" onclick="fonction2()">
+        <area id="3" shape="rect" coords="10,230,250,360"  href="#" alt="étude 2"          onclick="fonction3()">
+        <area id="4" shape="rect" coords="360,40,560,300"  href="#" alt="Toilettes gauche" onclick="fonction4()">
+        <area id="5" shape="rect" coords="300,260,580,380" href="#" alt="Foyer"            onclick="fonction5()">
+    </map>
+
+</body>
+
+</html>
